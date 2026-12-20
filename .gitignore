@@ -1,0 +1,37 @@
+# ARA 2623 — Seasons Chronicler · Deserts (local-first static agent)
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / test artefacts (tests run with plain `node tests/run.mjs`)
+node_modules/
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Local chronicle data — keep private diaries and precise locations out of git
+diary-local/
+chronicle-private/
+*.gpx
+.env
+.env.*
+!.env.example
+
+# Build / deploy output (GitHub Pages deploys from source via Actions)
+dist/
+build/
+_site/
+.cache/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
